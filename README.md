@@ -43,7 +43,7 @@ It includes **data cleaning, exploratory data analysis (EDA), and multiple regre
 house-price-prediction-python/
 │
 ├── King County House Price Prediction/
-│ ├── main.py # Main Python script (data cleaning, EDA, modeling)
+│ ├── main # Main Python script (data cleaning, EDA, modeling)
 │ └── kc_house_data_NaN.csv # Dataset (with missing values handled)
 │
 ├── assets/
@@ -61,8 +61,8 @@ house-price-prediction-python/
 ## ⚙️ How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/House_Price_Prediction.git
-   cd House_Price_Prediction
+   git clone https://github.com/abinashprasana/house-price-prediction-python.git
+   cd "house-price-prediction-python/King County House Price Prediction"
    ```
 
 2. Install dependencies:
@@ -72,7 +72,7 @@ house-price-prediction-python/
 
 3. Run the program:
    ```bash
-   python main.py
+   python main
    ```
 
 ---
